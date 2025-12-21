@@ -21,6 +21,7 @@ Source:	lklug-%{cvsdate}.tar.gz
 Source1:	%{fontconf}
 Source2:	%{fontname}.metainfo.xml
 BuildArch:	noarch
+BuildRequires:	make
 BuildRequires:	fontpackages-devel fontforge
 Requires:	fontpackages-filesystem
 Provides:	sinhala-fonts
