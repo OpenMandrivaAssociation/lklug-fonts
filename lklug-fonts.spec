@@ -7,7 +7,7 @@ Name:	%{fontname}-fonts
 # update versions on file changes. When in doubt use the timestamp of the most
 # recent file as version.
 Version:	0.6
-Release:	15.%{cvsdate}cvs
+Release:	16.%{cvsdate}cvs
 Summary:	Fonts for Sinhala language
 Group:		System/Fonts/True type
 License:	GPLv2
